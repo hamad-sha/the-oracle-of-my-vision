@@ -1,0 +1,261 @@
+{
+    "experiment_type": "held_out_test",
+    "timestamp_utc": "2026-09-03T19:06:08.231502+00:00",
+    "test_set": {
+        "number_of_images": 35,
+        "images": [
+            "ref_186.jpg",
+            "ref_194.jpg",
+            "ref_078.jpg",
+            "ref_090.jpg",
+            "ref_032.jpg",
+            "ref_196.jpg",
+            "ref_087.jpg",
+            "ref_091.jpg",
+            "ref_058.jpg",
+            "ref_128.jpg",
+            "ref_064.jpg",
+            "ref_036.jpg",
+            "ref_086.jpg",
+            "ref_061.jpg",
+            "ref_176.jpg",
+            "ref_088.jpg",
+            "ref_170.jpg",
+            "ref_151.jpg",
+            "ref_065.jpg",
+            "ref_083.jpg",
+            "ref_199.jpg",
+            "ref_161.jpg",
+            "ref_165.jpg",
+            "ref_023.jpg",
+            "ref_053.jpg",
+            "ref_139.jpg",
+            "ref_000.jpg",
+            "ref_144.jpg",
+            "ref_163.jpg",
+            "ref_156.jpg",
+            "ref_070.jpg",
+            "ref_038.jpg",
+            "ref_028.jpg",
+            "ref_098.jpg",
+            "ref_001.jpg"
+        ]
+    },
+    "metrics": {
+        "mean_absolute_error": 0.6576968803997241,
+        "spearman_rank_correlation": 0.4159663865546219,
+        "spearman_p_value": 0.012944139962776767
+    },
+    "per_image": [
+        {
+            "image": "ref_186.jpg",
+            "real_score": 0.414365125207407,
+            "predicted_score": 0.02508041448891163,
+            "absolute_error": 0.38928471071849535
+        },
+        {
+            "image": "ref_194.jpg",
+            "real_score": 1.0673442088591931,
+            "predicted_score": 0.3242705464363098,
+            "absolute_error": 0.7430736624228833
+        },
+        {
+            "image": "ref_078.jpg",
+            "real_score": -0.05360924533321748,
+            "predicted_score": -0.3577665686607361,
+            "absolute_error": 0.3041573233275186
+        },
+        {
+            "image": "ref_090.jpg",
+            "real_score": -1.2720076110236263,
+            "predicted_score": -0.1809193193912506,
+            "absolute_error": 1.0910882916323756
+        },
+        {
+            "image": "ref_032.jpg",
+            "real_score": 0.44550885493416026,
+            "predicted_score": 0.22818319499492645,
+            "absolute_error": 0.2173256599392338
+        },
+        {
+            "image": "ref_196.jpg",
+            "real_score": -0.8659302650946755,
+            "predicted_score": 0.1581677347421646,
+            "absolute_error": 1.0240979998368402
+        },
+        {
+            "image": "ref_087.jpg",
+            "real_score": 0.5414330186414876,
+            "predicted_score": 0.10515954345464706,
+            "absolute_error": 0.43627347518684056
+        },
+        {
+            "image": "ref_091.jpg",
+            "real_score": 0.5603800243844538,
+            "predicted_score": -0.021231921389698982,
+            "absolute_error": 0.5816119457741528
+        },
+        {
+            "image": "ref_058.jpg",
+            "real_score": -0.10909017560392864,
+            "predicted_score": -0.3165969252586365,
+            "absolute_error": 0.20750674965470783
+        },
+        {
+            "image": "ref_128.jpg",
+            "real_score": -1.1229708075163591,
+            "predicted_score": 0.06117727607488632,
+            "absolute_error": 1.1841480835912455
+        },
+        {
+            "image": "ref_064.jpg",
+            "real_score": -1.2376467877133397,
+            "predicted_score": -0.038838520646095276,
+            "absolute_error": 1.1988082670672444
+        },
+        {
+            "image": "ref_036.jpg",
+            "real_score": -0.5481166127115067,
+            "predicted_score": -0.059417590498924255,
+            "absolute_error": 0.48869902221258243
+        },
+        {
+            "image": "ref_086.jpg",
+            "real_score": 0.5631967150753682,
+            "predicted_score": 0.1163746565580368,
+            "absolute_error": 0.44682205851733137
+        },
+        {
+            "image": "ref_061.jpg",
+            "real_score": 0.9209884029284333,
+            "predicted_score": 0.3721107840538025,
+            "absolute_error": 0.5488776188746308
+        },
+        {
+            "image": "ref_176.jpg",
+            "real_score": 0.3652751631832943,
+            "predicted_score": 0.4344933032989502,
+            "absolute_error": 0.06921814011565591
+        },
+        {
+            "image": "ref_088.jpg",
+            "real_score": 0.38067090333757014,
+            "predicted_score": -0.1201876550912857,
+            "absolute_error": 0.5008585584288558
+        },
+        {
+            "image": "ref_170.jpg",
+            "real_score": 0.661079180374694,
+            "predicted_score": 0.4358638525009155,
+            "absolute_error": 0.22521532787377851
+        },
+        {
+            "image": "ref_151.jpg",
+            "real_score": 0.6148455818456485,
+            "predicted_score": 0.34622207283973694,
+            "absolute_error": 0.2686235090059116
+        },
+        {
+            "image": "ref_065.jpg",
+            "real_score": 0.3139399657632312,
+            "predicted_score": -0.09154850244522095,
+            "absolute_error": 0.40548846820845214
+        },
+        {
+            "image": "ref_083.jpg",
+            "real_score": -0.7298975622497176,
+            "predicted_score": 0.2567710280418396,
+            "absolute_error": 0.9866685902915572
+        },
+        {
+            "image": "ref_199.jpg",
+            "real_score": 1.0600556509593746,
+            "predicted_score": -0.15382254123687744,
+            "absolute_error": 1.213878192196252
+        },
+        {
+            "image": "ref_161.jpg",
+            "real_score": -0.1921799913872041,
+            "predicted_score": -0.1001669317483902,
+            "absolute_error": 0.0920130596388139
+        },
+        {
+            "image": "ref_165.jpg",
+            "real_score": 0.2502683015907256,
+            "predicted_score": 0.4035554826259613,
+            "absolute_error": 0.1532871810352357
+        },
+        {
+            "image": "ref_023.jpg",
+            "real_score": -1.096990212567139,
+            "predicted_score": 0.18654495477676392,
+            "absolute_error": 1.2835351673439028
+        },
+        {
+            "image": "ref_053.jpg",
+            "real_score": 0.5614471599321095,
+            "predicted_score": -0.016206936910748482,
+            "absolute_error": 0.577654096842858
+        },
+        {
+            "image": "ref_139.jpg",
+            "real_score": -1.7241987959209486,
+            "predicted_score": -0.5198041796684265,
+            "absolute_error": 1.204394616252522
+        },
+        {
+            "image": "ref_000.jpg",
+            "real_score": -0.5439714057745089,
+            "predicted_score": 0.22656236588954926,
+            "absolute_error": 0.7705337716640581
+        },
+        {
+            "image": "ref_144.jpg",
+            "real_score": 1.1615225203197852,
+            "predicted_score": 0.47912293672561646,
+            "absolute_error": 0.6823995835941687
+        },
+        {
+            "image": "ref_163.jpg",
+            "real_score": 1.0325093561776817,
+            "predicted_score": 0.5486413240432739,
+            "absolute_error": 0.48386803213440777
+        },
+        {
+            "image": "ref_156.jpg",
+            "real_score": -0.2711226428078002,
+            "predicted_score": -0.26360833644866943,
+            "absolute_error": 0.007514306359130751
+        },
+        {
+            "image": "ref_070.jpg",
+            "real_score": -1.7356330663260202,
+            "predicted_score": 0.5535687208175659,
+            "absolute_error": 2.289201787143586
+        },
+        {
+            "image": "ref_038.jpg",
+            "real_score": 0.749538956299149,
+            "predicted_score": 0.22674016654491425,
+            "absolute_error": 0.5227987897542348
+        },
+        {
+            "image": "ref_028.jpg",
+            "real_score": -1.856895178102524,
+            "predicted_score": -0.3383285403251648,
+            "absolute_error": 1.5185666377773592
+        },
+        {
+            "image": "ref_098.jpg",
+            "real_score": -0.8977399991217466,
+            "predicted_score": -0.005991095677018166,
+            "absolute_error": 0.8917489034447285
+        },
+        {
+            "image": "ref_001.jpg",
+            "real_score": 0.1991632128360502,
+            "predicted_score": 0.20931243896484375,
+            "absolute_error": 0.010149226128793543
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+timestamp,ref_slot,removed_source,replacement_source,old_file,new_file,status,reason_tags,reason_note
+2026-10-24 21:44:11,ref_232.jpg,170158.jpg,6530.jpg,,,active,Other,big text in top right of the image
+2026-10-24 22:12:21,ref_252.jpg,256757.jpg,477377.jpg,,,active,Other,3 images in one
+2026-10-24 22:26:56,ref_318.jpg,434238.jpg,793753.jpg,,,active,Other,extreme aspect ratio
+2026-10-24 22:28:35,ref_267.jpg,310667.jpg,76986.jpg,,,active,Other,extreme aspect ratio
+2026-10-24 22:29:32,ref_329.jpg,466889.jpg,374515.jpg,,,active,Watermark,watermark in center
+2026-10-24 22:50:06,ref_338.jpg,511408.jpg,595255.jpg,,,active,Other,text across image
+2026-10-24 22:57:45,ref_354.jpg,543876.jpg,77380.jpg,,,active,Watermark,watermark in center
+2026-10-24 22:58:41,ref_357.jpg,548.jpg,33124.jpg,,,active,Watermark,watermark in center
+2026-10-24 23:02:27,ref_361.jpg,5686.jpg,866414.jpg,,,active,Other,unreadable fine text (pixelated)
+2026-10-24 23:16:21,ref_426.jpg,747877.jpg,645840.jpg,,,active,Watermark,watermark in center
+2026-10-24 23:26:00,ref_468.jpg,882973.jpg,198787.jpg,,,active,Watermark,watermark in center
+2026-10-24 23:26:17,ref_469.jpg,884577.jpg,24233.jpg,,,active,Watermark,watermark in center
+2026-10-28 15:08:29,ref_467.jpg,878334.jpg,244804.jpg,ref_467.jpg,ref_467.jpg,active,Watermark,watermark in center
+2026-11-12 23:35:50,ref_034.jpg,235762.jpg,957586.jpg,ref_034.jpg,ref_034r.jpg,active,,pilot image over-cropped; replaced with random unused image (removed_source corrected 22 Nov: was logged as 725902.jpg; the image matching ref_034 is 235762.jpg)

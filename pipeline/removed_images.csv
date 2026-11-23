@@ -1,0 +1,6 @@
+timestamp,ref_slot,removed_source,replacement_source,old_file,new_file,status,reason_tags,reason_note
+reconstructed,ref_079.jpg,423332.jpg,19739.jpg,,,superseded,Watermark,watermark text in centre
+reconstructed,ref_079.jpg,19739.jpg,54324.jpg,,,active,Other,"3 photos in one (triptych) with a border; drawn as a replacement, then removed; written as ""1973.jpg"" in extracted_log.csv (name cut short)"
+reconstructed,ref_111.jpg,602746.jpg,542.jpg,,,active,Watermark,watermark text in centre
+reconstructed,ref_120.jpg,638814.jpg,1008.jpg,,,active,Watermark,watermark text in centre
+reconstructed,ref_144.jpg,725902.jpg,916657.jpg,,,active,Watermark,watermark text in centre

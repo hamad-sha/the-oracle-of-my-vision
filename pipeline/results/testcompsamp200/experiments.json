@@ -1,0 +1,19 @@
+[
+    {
+        "experiment_id": "exp_001",
+        "timestamp_utc": "2026-09-03T19:06:08.232240+00:00",
+        "test_set_size": 35,
+        "number_of_images": 199,
+        "evaluation": {
+            "mae": 0.6576968803997241,
+            "spearman_rho": 0.4159663865546219,
+            "spearman_p_value": 0.012944139962776767
+        },
+        "files_used": {
+            "embeddings": "C:\\the-oracle-of-my-vision\\pipeline\\results\\embeddings.npz",
+            "scores": "C:\\the-oracle-of-my-vision\\pipeline\\results\\scores.json",
+            "model": "C:\\the-oracle-of-my-vision\\pipeline\\results\\taste_model.pkl",
+            "split": "C:\\the-oracle-of-my-vision\\pipeline\\results\\train_test_split.json"
+        }
+    }
+]

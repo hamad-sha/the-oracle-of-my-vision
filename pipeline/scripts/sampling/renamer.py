@@ -15,7 +15,7 @@ def organize_photos(input_directory, output_directory, prefix="ref"):
     images = []
     for p in input_path.iterdir():
         if p.is_file() and p.suffix.lower() in valid_extensions:
-            images.append(p)  # more efficeintly: images = [p for p in input_path.iterdir() if p.is_file() and p.suffix.lower() in valid_extensions] 
+            images.append(p)
     if not images:
         print(f"No supported images found in {input_directory}.")
         return

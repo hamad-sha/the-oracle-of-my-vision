@@ -1,0 +1,201 @@
+new_name,source_filename,match
+ref_000.jpg,10510.jpg,exact
+ref_001.jpg,10912.jpg,exact
+ref_002.jpg,119007.jpg,exact
+ref_003.jpg,120149.jpg,exact
+ref_004.jpg,121929.jpg,exact
+ref_005.jpg,12327.jpg,exact
+ref_006.jpg,123481.jpg,exact
+ref_007.jpg,131998.jpg,near d=6
+ref_008.jpg,133300.jpg,exact
+ref_009.jpg,134246.jpg,near d=8
+ref_010.jpg,141367.jpg,near d=5
+ref_011.jpg,148906.jpg,exact
+ref_012.jpg,150936.jpg,exact
+ref_013.jpg,153984.jpg,near d=3
+ref_014.jpg,155675.jpg,near d=13
+ref_015.jpg,162539.jpg,exact
+ref_016.jpg,16331.jpg,exact
+ref_017.jpg,168050.jpg,near d=6
+ref_018.jpg,171372.jpg,near d=1
+ref_019.jpg,173419.jpg,exact
+ref_020.jpg,17408.jpg,near d=5
+ref_021.jpg,176205.jpg,exact
+ref_022.jpg,180508.jpg,exact
+ref_023.jpg,181430.jpg,exact
+ref_024.jpg,181586.jpg,exact
+ref_025.jpg,188903.jpg,exact
+ref_026.jpg,190590.jpg,exact
+ref_027.jpg,194732.jpg,exact
+ref_028.jpg,20394.jpg,near d=3
+ref_029.jpg,218864.jpg,exact
+ref_030.jpg,221082.jpg,exact
+ref_031.jpg,22118.jpg,near d=2
+ref_032.jpg,224700.jpg,exact
+ref_033.jpg,233308.jpg,exact
+ref_034.jpg,725902.jpg,CHECK d=26
+ref_035.jpg,239390.jpg,exact
+ref_036.jpg,239545.jpg,exact
+ref_037.jpg,242242.jpg,exact
+ref_038.jpg,242946.jpg,exact
+ref_039.jpg,249414.jpg,exact
+ref_040.jpg,268768.jpg,near d=2
+ref_041.jpg,274815.jpg,near d=5
+ref_042.jpg,282890.jpg,exact
+ref_043.jpg,284614.jpg,near d=11
+ref_044.jpg,285697.jpg,exact
+ref_045.jpg,287819.jpg,exact
+ref_046.jpg,290066.jpg,near d=3
+ref_047.jpg,290680.jpg,exact
+ref_048.jpg,291034.jpg,exact
+ref_049.jpg,291639.jpg,exact
+ref_050.jpg,294921.jpg,near d=7
+ref_051.jpg,2988.jpg,exact
+ref_052.jpg,30041.jpg,exact
+ref_053.jpg,303564.jpg,near d=3
+ref_054.jpg,303614.jpg,near d=0
+ref_055.jpg,31329.jpg,exact
+ref_056.jpg,313319.jpg,exact
+ref_057.jpg,314835.jpg,exact
+ref_058.jpg,318582.jpg,near d=3
+ref_059.jpg,328214.jpg,exact
+ref_060.jpg,330072.jpg,near d=1
+ref_061.jpg,330509.jpg,exact
+ref_062.jpg,332210.jpg,exact
+ref_063.jpg,332706.jpg,exact
+ref_064.jpg,334967.jpg,exact
+ref_065.jpg,339539.jpg,exact
+ref_066.jpg,341977.jpg,exact
+ref_067.jpg,342092.jpg,exact
+ref_068.jpg,342369.jpg,near d=4
+ref_069.jpg,354028.jpg,exact
+ref_070.jpg,356990.jpg,exact
+ref_071.jpg,377347.jpg,exact
+ref_072.jpg,3778.jpg,exact
+ref_073.jpg,386855.jpg,near d=9
+ref_074.jpg,398616.jpg,exact
+ref_075.jpg,402242.jpg,near d=9
+ref_076.jpg,405652.jpg,exact
+ref_077.jpg,418616.jpg,near d=7
+ref_078.jpg,421120.jpg,exact
+ref_079.jpg,54324.jpg,exact
+ref_080.jpg,423606.jpg,exact
+ref_081.jpg,426178.jpg,exact
+ref_082.jpg,42995.jpg,exact
+ref_083.jpg,436663.jpg,exact
+ref_084.jpg,437374.jpg,exact
+ref_085.jpg,437750.jpg,near d=12
+ref_086.jpg,43785.jpg,exact
+ref_087.jpg,439319.jpg,exact
+ref_088.jpg,442123.jpg,exact
+ref_089.jpg,449815.jpg,exact
+ref_090.jpg,45269.jpg,exact
+ref_091.jpg,454271.jpg,near d=12
+ref_092.jpg,472191.jpg,near d=12
+ref_093.jpg,474249.jpg,near d=8
+ref_094.jpg,474486.jpg,exact
+ref_095.jpg,474849.jpg,near d=3
+ref_096.jpg,479974.jpg,exact
+ref_097.jpg,498996.jpg,exact
+ref_098.jpg,502522.jpg,exact
+ref_099.jpg,508107.jpg,exact
+ref_100.jpg,50894.jpg,exact
+ref_101.jpg,512411.jpg,near d=6
+ref_102.jpg,518553.jpg,near d=3
+ref_103.jpg,544808.jpg,near d=3
+ref_104.jpg,551337.jpg,exact
+ref_105.jpg,559378.jpg,near d=4
+ref_106.jpg,564225.jpg,exact
+ref_107.jpg,58490.jpg,near d=3
+ref_108.jpg,591639.jpg,exact
+ref_109.jpg,593637.jpg,exact
+ref_110.jpg,596610.jpg,CHECK d=17
+ref_111.jpg,542.jpg,exact
+ref_112.jpg,603075.jpg,near d=15
+ref_113.jpg,608607.jpg,exact
+ref_114.jpg,609838.jpg,near d=7
+ref_115.jpg,614622.jpg,near d=3
+ref_116.jpg,61873.jpg,exact
+ref_117.jpg,618922.jpg,near d=9
+ref_118.jpg,624837.jpg,exact
+ref_119.jpg,633598.jpg,exact
+ref_120.jpg,1008.jpg,exact
+ref_121.jpg,639610.jpg,near d=10
+ref_122.jpg,644401.jpg,near d=2
+ref_123.jpg,645719.jpg,CHECK d=18
+ref_124.jpg,650610.jpg,exact
+ref_125.jpg,650879.jpg,near d=8
+ref_126.jpg,65599.jpg,exact
+ref_127.jpg,657083.jpg,exact
+ref_128.jpg,661952.jpg,near d=3
+ref_129.jpg,669099.jpg,exact
+ref_130.jpg,67533.jpg,near d=11
+ref_131.jpg,676311.jpg,exact
+ref_132.jpg,681558.jpg,exact
+ref_133.jpg,682087.jpg,exact
+ref_134.jpg,68537.jpg,near d=2
+ref_135.jpg,68627.jpg,near d=7
+ref_136.jpg,689642.jpg,exact
+ref_137.jpg,693935.jpg,exact
+ref_138.jpg,69589.jpg,exact
+ref_139.jpg,701316.jpg,exact
+ref_140.jpg,706642.jpg,exact
+ref_141.jpg,716407.jpg,exact
+ref_142.jpg,72249.jpg,exact
+ref_143.jpg,725769.jpg,exact
+ref_144.jpg,916657.jpg,near d=5
+ref_145.jpg,726891.jpg,exact
+ref_146.jpg,728738.jpg,exact
+ref_147.jpg,729927.jpg,exact
+ref_148.jpg,733319.jpg,near d=3
+ref_149.jpg,741116.jpg,exact
+ref_150.jpg,743300.jpg,near d=5
+ref_151.jpg,743523.jpg,near d=7
+ref_152.jpg,745580.jpg,near d=2
+ref_153.jpg,756461.jpg,exact
+ref_154.jpg,757917.jpg,near d=6
+ref_155.jpg,760040.jpg,exact
+ref_156.jpg,766497.jpg,near d=4
+ref_157.jpg,767150.jpg,exact
+ref_158.jpg,771.jpg,exact
+ref_159.jpg,773229.jpg,near d=2
+ref_160.jpg,773937.jpg,exact
+ref_161.jpg,776597.jpg,exact
+ref_162.jpg,777912.jpg,exact
+ref_163.jpg,784465.jpg,exact
+ref_164.jpg,78666.jpg,near d=0
+ref_165.jpg,791717.jpg,near d=15
+ref_166.jpg,796208.jpg,CHECK d=18
+ref_167.jpg,801127.jpg,CHECK d=21
+ref_168.jpg,802955.jpg,near d=3
+ref_169.jpg,817252.jpg,near d=6
+ref_170.jpg,827563.jpg,near d=4
+ref_171.jpg,828196.jpg,near d=13
+ref_172.jpg,828906.jpg,exact
+ref_173.jpg,830370.jpg,exact
+ref_174.jpg,839695.jpg,exact
+ref_175.jpg,846761.jpg,near d=2
+ref_176.jpg,849733.jpg,exact
+ref_177.jpg,856593.jpg,exact
+ref_178.jpg,860141.jpg,exact
+ref_179.jpg,865443.jpg,exact
+ref_180.jpg,871189.jpg,exact
+ref_181.jpg,87145.jpg,exact
+ref_182.jpg,872369.jpg,near d=0
+ref_183.jpg,877675.jpg,exact
+ref_184.jpg,879864.jpg,exact
+ref_185.jpg,886046.jpg,exact
+ref_186.jpg,893621.jpg,exact
+ref_187.jpg,894175.jpg,near d=3
+ref_188.jpg,900213.jpg,exact
+ref_189.jpg,904677.jpg,exact
+ref_190.jpg,917027.jpg,near d=2
+ref_191.jpg,918505.jpg,near d=9
+ref_192.jpg,924572.jpg,exact
+ref_193.jpg,926942.jpg,exact
+ref_194.jpg,935603.jpg,near d=5
+ref_195.jpg,939041.jpg,exact
+ref_196.jpg,939459.jpg,exact
+ref_197.jpg,948930.jpg,exact
+ref_198.jpg,97479.jpg,near d=8
+ref_199.jpg,98877.jpg,exact

@@ -1,27 +1,12 @@
-"""
-The Oracle of My Vision — Pairwise A/B Preference Labeling App
-----------------------------------------------------------------
-Run this file () and a local web UI opens
-where you pick which of two images you prefer. Every decision is
-logged to comparisons.jsonl automatically. Close the browser tab /
-stop the script any time — your progress is saved after every click,
-nothing is lost, and running it again later picks up where you left off.
-
-Generated with Claude Sonnet 5, reviewed and implemented.
-"""
-
 import json
 import random
 from pathlib import Path
 
 import gradio as gr
 
-# ---- CONFIG: adjust these paths if your folders differ ----
 DATASET_DIR = Path("C:/the-oracle-of-my-vision/pipeline/sampled_renamed")
 LOG_PATH = Path("C:/the-oracle-of-my-vision/pipeline/results/comparisons.jsonl")
 
-
-# ---------------- Backend logic (your existing functions) ----------------
 
 def load_images():
     return [
@@ -31,7 +16,6 @@ def load_images():
 
 
 def load_shown_pairs():
-    """Reads existing log, returns set of pairs already shown (order-independent)."""
     shown = set()
     if LOG_PATH.exists():
         with open(LOG_PATH, "r") as f:
@@ -46,7 +30,7 @@ def pick_new_pair(images, shown_pairs, max_attempts=50):
         a, b = random.sample(images, 2)
         if frozenset([a, b]) not in shown_pairs:
             return a, b
-    return None  # pool likely exhausted of new unique pairs
+    return None
 
 
 def log_comparison(image_a, image_b, winner, review=""):
@@ -56,7 +40,6 @@ def log_comparison(image_a, image_b, winner, review=""):
 
 
 def get_appearance_counts():
-    """Diagnostic: how many times has each image appeared so far."""
     counts = {}
     if LOG_PATH.exists():
         with open(LOG_PATH, "r") as f:
@@ -81,9 +64,6 @@ def total_comparisons_logged():
         return sum(1 for _ in f)
 
 
-# ---------------- Gradio UI wiring ----------------
-
-# Load the pool once at startup
 all_images = load_images()
 if len(all_images) < 2:
     raise RuntimeError(f"Need at least 2 images in {DATASET_DIR}, found {len(all_images)}.")
@@ -98,10 +78,9 @@ def get_status_text():
 
 
 def new_round():
-    """Picks a fresh pair and returns their file paths + updated status text."""
     pair = pick_new_pair(all_images, shown_pairs_cache)
     if pair is None:
-        return None, None, "No new unique pairs left to show — pool exhausted at current size.", "", ""
+        return None, None, "No new unique pairs left to show - pool exhausted at current size.", "", ""
     a, b = pair
     path_a = str(DATASET_DIR / a)
     path_b = str(DATASET_DIR / b)
@@ -109,9 +88,7 @@ def new_round():
 
 
 def choose_winner(winner_side, image_a_name, image_b_name, review_text):
-    """Called when user clicks 'A' or 'B'. Logs the result, then serves the next pair."""
     if image_a_name is None or image_b_name is None:
-        # nothing to log yet (e.g. app just opened) — just serve a pair
         return new_round() + ("",)
 
     winner_filename = image_a_name if winner_side == "A" else image_b_name
@@ -119,14 +96,13 @@ def choose_winner(winner_side, image_a_name, image_b_name, review_text):
     shown_pairs_cache.add(frozenset([image_a_name, image_b_name]))
 
     path_a, path_b, status, a, b = new_round()
-    return path_a, path_b, status, a, b, ""  # last "" clears the review textbox
+    return path_a, path_b, status, a, b, ""
 
 
-with gr.Blocks(title="The Oracle of My Vision — A/B Preference Labeling") as demo:
+with gr.Blocks(title="The Oracle of My Vision - A/B Preference Labeling") as demo:
     gr.Markdown("## The Oracle of My Vision\n### Which photo do you prefer?")
     status_display = gr.Markdown(get_status_text())
 
-    # Hidden state: track which filenames are currently displayed
     image_a_state = gr.State(None)
     image_b_state = gr.State(None)
 
@@ -143,7 +119,6 @@ with gr.Blocks(title="The Oracle of My Vision — A/B Preference Labeling") as d
         btn_a = gr.Button("Prefer A", variant="primary")
         btn_b = gr.Button("Prefer B", variant="primary")
 
-    # Wire buttons: clicking either updates state, logs the choice, loads the next pair
     btn_a.click(
         fn=lambda a, b, r: choose_winner("A", a, b, r),
         inputs=[image_a_state, image_b_state, review_box],
@@ -155,7 +130,6 @@ with gr.Blocks(title="The Oracle of My Vision — A/B Preference Labeling") as d
         outputs=[img_a, img_b, status_display, image_a_state, image_b_state, review_box],
     )
 
-    # Load the very first pair when the app opens
     demo.load(
         fn=new_round,
         inputs=None,

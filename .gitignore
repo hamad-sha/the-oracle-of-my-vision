@@ -1,40 +1,27 @@
-# Virtual environment
-venv/
-.venv/
-env/
-
-# Data
-pipeline/*
-!pipeline/results/
-!pipeline/results/comparisons.jsonl
-!pipeline/results/scores.json
-
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
-
-# Editor config
-.vscode/
-
-# Environment variables / secrets
-.env
-
-# Model checkpoints / large files
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.gif
+*.npz
 *.pt
 *.pth
 *.ckpt
 checkpoints/
-
-# OS junk
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.vscode/
 .DS_Store
 Thumbs.db
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Junk
-function.txt
+.env
+*.tmp
+*.bak*
 test.py
-.vscode/
-
+function.txt
+misc/code_notes.md
