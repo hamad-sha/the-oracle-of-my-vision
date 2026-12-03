@@ -25,3 +25,5 @@ Thumbs.db
 test.py
 function.txt
 misc/code_notes.md
+ground_truth_dataset.csv
+AVA.txt

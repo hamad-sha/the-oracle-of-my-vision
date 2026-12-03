@@ -1,0 +1,105 @@
+{
+ "run_at": "2026-11-25 07:16:45",
+ "photos": 500,
+ "comparisons": 2984,
+ "excluded": [
+  "ref_034.jpg",
+  "ref_467.jpg"
+ ],
+ "main_check": {
+  "rho": 0.4543658814635259,
+  "pair_accuracy": 0.6638935108153078,
+  "test_pairs": 601
+ },
+ "per_round": {
+  "leak_free": {
+   "per_round": [
+    0.367020702070207,
+    0.4826282628262826,
+    0.4108730873087309,
+    0.49300930093009293,
+    0.5131953195319532
+   ],
+   "mean": 0.4533453345334533,
+   "sd": 0.055260428478740374,
+   "pooled": 0.4543658814635259
+  },
+  "original": {
+   "per_round": [
+    0.3679687968796879,
+    0.4665826582658265,
+    0.43662766276627657,
+    0.4772517251725172,
+    0.531125112511251
+   ],
+   "mean": 0.4559111911191119,
+   "sd": 0.05353905442987898,
+   "pooled": 0.45083316333265333
+  }
+ },
+ "photo_bootstrap": {
+  "model_pairwise": 0.6638935108153078,
+  "model_pairwise_ci_photos": [
+   0.5943684917608758,
+   0.7372174122174122
+  ],
+  "model_rho": 0.4543658814635259,
+  "model_rho_ci_photos": [
+   0.38431382399848213,
+   0.521651463855008
+  ],
+  "crowd_pairwise": 0.6405990016638935,
+  "crowd_pairwise_ci_photos": [
+   0.5690774338069099,
+   0.7076286479649235
+  ],
+  "model_minus_crowd_pairwise": 0.02329450915141429,
+  "model_minus_crowd_pairwise_ci_photos": [
+   -0.06477659574468078,
+   0.10982738331332625
+  ]
+ },
+ "personal_taste": {
+  "crowd_rho_with_me": 0.38545254131533524,
+  "partial_spearman_model_me_given_crowd": 0.36636530613453644,
+  "partial_ci": [
+   0.28650246566250737,
+   0.43688680882801256
+  ],
+  "leftover_model_rho": 0.36071558686234745,
+  "leftover_model_rho_ci": [
+   0.2785358729791151,
+   0.4345950564269752
+  ],
+  "leftover_permutation": {
+   "observed_original_scoring": 0.3532136368545474,
+   "null_mean": -0.05763179904522364,
+   "null_max": 0.21060919443677772,
+   "p": 0.000999000999000999
+  }
+ },
+ "permutation_in_fold": {
+  "observed": 0.45083316333265333,
+  "null_mean": -0.06344415348101491,
+  "null_max": 0.1714143496573986,
+  "p": 0.000999000999000999,
+  "shuffles": 1000
+ },
+ "overexposure": {
+  "definition": "share of pixels with any channel at 255",
+  "rho_with_my_score": 0.012133349426740296,
+  "ci": [
+   -0.08255611665210047,
+   0.1047116922302595
+  ],
+  "median_share": 0.006988857405228817,
+  "photos_at_or_above_1pct": 215,
+  "their_avg_score_minus_rest_z": -0.017308594257172363,
+  "diff_ci": [
+   -0.21563267829201366,
+   0.15472233077091685
+  ],
+  "image_check_mismatches_vs_final_run": 0
+ },
+ "seconds": 335
+}

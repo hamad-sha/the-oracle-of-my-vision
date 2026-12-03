@@ -44,7 +44,7 @@ folders, download the AVA dataset and use the file names in the `rename_map.csv`
 ## Technical Stack
 
 * **Language:** Python
-* **Deep learning:** PyTorch (CUDA on an RTX 5080; Apple MPS for the demo)
+* **Deep learning:** PyTorch (CUDA on an RTX 5080)
 * **Vision backbone:** CLIP ViT-B/32 via Hugging Face Transformers
 * **Preference scores:** Bradley-Terry (`choix`)
 * **Prediction:** ridge regression with 5-fold cross-validation (`scikit-learn`)

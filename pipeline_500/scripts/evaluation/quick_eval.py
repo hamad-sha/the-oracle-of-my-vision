@@ -26,6 +26,10 @@ OLD_COUNT = 200
 CLIP_NAME = "openai/clip-vit-base-patch32"
 
 
+def image_file(name):
+    return IMAGES / (name[:-5] + ".jpg" if name.endswith("r.jpg") else name)
+
+
 def ref_num(name):
     return int("".join(ch for ch in name.split("_")[1].split(".")[0] if ch.isdigit()))
 
@@ -107,7 +111,7 @@ def embeddings(names, fake=False):
     todo = [n for n in names if n not in cached]
     if todo:
         import torch
-        from PIL import Image
+        from PIL import Image, ImageOps
         from transformers import CLIPModel, CLIPProcessor
         dev = "cuda" if torch.cuda.is_available() else ("mps" if torch.backends.mps.is_available() else "cpu")
         model = CLIPModel.from_pretrained(CLIP_NAME).to(dev).eval()
@@ -116,7 +120,7 @@ def embeddings(names, fake=False):
         with torch.no_grad():
             for i in range(0, len(todo), 32):
                 batch = todo[i:i + 32]
-                ims = [Image.open(IMAGES / n).convert("RGB") for n in batch]
+                ims = [ImageOps.exif_transpose(Image.open(image_file(n))).convert("RGB") for n in batch]
                 inp = proc(images=ims, return_tensors="pt").to(dev)
                 pooled = model.vision_model(pixel_values=inp["pixel_values"]).pooler_output
                 f = model.visual_projection(pooled)
